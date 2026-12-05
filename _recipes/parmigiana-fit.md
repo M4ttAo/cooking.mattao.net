@@ -6,10 +6,11 @@ permalink: /recipes/parmigiana-fit/
 icon: 🍝
 cover: /assets/images/recipes/parmigiana-fit/cover.png
 image: /assets/images/recipes/parmigiana-fit/cover.png
-categories: [Da Forno, Fit, Piatto Unico, Vegetariano]
-tags: [Da Forno, Fit, Piatto Unico, Vegetariano]
+categories: [Fit, Piatto Unico, Vegetariano]
+tags: [Fit, Piatto Unico, Vegetariano]
 date: 2026-11-01
 ---
+
 ## Ingredienti
 
 Per 3 porzioni
@@ -36,4 +37,5 @@ In una teglia 26x32 fare uno strato sottile di sugo, poi alternare gli strati al
 Cuocere in forno ventilato a 190° per 30 minuti, alla fine lasciarla raffreddare 15 minuti prima di tagliarla.
 
 ## Conservazione
+
 Conservare in frigo e mangiare entro 3 giorni, oppure in freezer fino a 3 mesi.

@@ -38,3 +38,13 @@ Spalmare il burro tenuto a temperatura ambiente e spolverare con abbondante zucc
 
 Arrotolare ben stretto e tagliare con uno spago circa 2/3cm di spessore. Riporle a lievitare al raddoppio in teglia coperta imburrata.
 Spennellare con abbondante latte e cuocere a 180° in forno statico per 20 minuti.
+
+## Conservazione
+
+Una volta raffreddati riporli in frigo se si mangiano il giorno dopo, oppure in freezer si conservano circa per 3 mesi.
+
+## Rigenerazione
+
+Basta lasciarli scongelare e mangiarli freddi, oppure spennellarli con un goccio di latte e metterli in microonde per circa 1 minuto.
+
+### [Link alla ricetta originale](https://www.instagram.com/reel/DQCas07ih2q/?evlk=b3cwbHNvdW9qbHhx)
