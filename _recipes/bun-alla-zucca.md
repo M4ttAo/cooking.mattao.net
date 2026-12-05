@@ -6,9 +6,10 @@ permalink: /recipes/bun-alla-zucca/
 icon: 🍔
 cover: /assets/images/recipes/bun-alla-zucca/cover.jpg
 image: /assets/images/recipes/bun-alla-zucca/cover.jpg
-tags: [Da Forno, Secondi]
+tags: [Impasti, Secondi]
 date: 2026-09-04
 ---
+
 ![image](/assets/images/recipes/bun-alla-zucca/bun.jpg)
 
 ### Ingredienti

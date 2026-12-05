@@ -6,9 +6,10 @@ permalink: /recipes/pizza-romana-alice-pizza/
 icon: 🍕
 cover: /assets/images/recipes/pizza-romana-alice-pizza/cover.jpg
 image: /assets/images/recipes/pizza-romana-alice-pizza/cover.jpg
-tags: [Da Forno, Primi, Piatto Unico, Vegetariano, Vegano]
+tags: [Impasti, Primi, Vegetariano, Vegano]
 date: 2026-09-04
 ---
+
 ![image](/assets/images/recipes/pizza-romana-alice-pizza/pizza.jpg)
 
 ## Ingredienti

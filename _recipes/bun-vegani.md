@@ -6,10 +6,11 @@ permalink: /recipes/bun-vegani/
 icon: 🍔
 cover: /assets/images/recipes/bun-vegani/cover.jpg
 image: /assets/images/recipes/bun-vegani/cover.jpg
-tags: [Da Forno, Secondi, Fit, Piatto Unico, Vegano, Vegetariano]
+tags: [Impasti, Secondi, Fit, Vegano, Vegetariano]
 date: 2026-09-04
 top: true
 ---
+
 ## Ingredienti
 
 Impasto per 3 bun da 160g

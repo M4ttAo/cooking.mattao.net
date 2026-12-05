@@ -6,14 +6,15 @@ permalink: /recipes/grissini-al-pomodoro/
 icon: 🥖
 cover: /assets/images/recipes/grissini-al-pomodoro/cover.jpg
 image: /assets/images/recipes/grissini-al-pomodoro/cover.jpg
-tags: [Da Forno, Vegetariano, Vegano]
+tags: [Impasti, Vegetariano, Vegano]
 date: 2026-09-04
 ---
+
 ![image](/assets/images/recipes/grissini-al-pomodoro/grissini.jpg)
 
 ## Ingredienti
 
-- **Farina:** 200g di tipo 2
+- **Farina:** 200g
 - **Acqua:** 125g
 - **Olio:** 15g
 - **Sale:** 5g
@@ -27,7 +28,7 @@ Impastare tutti gli ingredienti e formare un panetto.
 
 Lasciarlo lievitare fino al raddoppio (2 ore a 21°)
 
-Stendere con semola rimacinata e formare i grissini, infine infornare a 200° statico per 10’, e successivamente ventilato per 5’
+Stendere con semola e formare i grissini, infine infornare a 180° ventilato per 15 minuti.
 
 ## Conservazione
 

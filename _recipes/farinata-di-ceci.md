@@ -6,9 +6,10 @@ permalink: /recipes/farinata-di-ceci/
 icon: 🥧
 cover: /assets/images/recipes/farinata-di-ceci/cover.jpg
 image: /assets/images/recipes/farinata-di-ceci/cover.jpg
-tags: [Da Forno, Primi, Secondi, Fit, Piatto Unico, Vegetariano]
+tags: [Impasti, Primi, Secondi, Fit, Piatto Unico, Vegetariano, Vegano]
 date: 2026-09-04
 ---
+
 ![image](/assets/images/recipes/farinata-di-ceci/farinata.png)
 
 ## Ingredienti:
