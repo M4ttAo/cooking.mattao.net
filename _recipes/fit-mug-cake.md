@@ -6,7 +6,8 @@ permalink: /recipes/fit-mug-cake/
 icon: 🧁
 cover: /assets/images/recipes/fit-mug-cake/cover.jpg
 image: /assets/images/recipes/fit-mug-cake/cover.jpg
-tags: [Fit, Dolci, Colazione]
+categories: [Fit, Dolci, Colazione, Vegetariano]
+tags: [Fit, Dolci, Colazione, Vegetariano]
 date: 2026-09-04
 ---
 ![image](/assets/images/recipes/fit-mug-cake/mug-cake.jpg)
