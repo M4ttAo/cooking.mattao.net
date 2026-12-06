@@ -8,6 +8,7 @@ cover: /assets/images/recipes/cinnamon-roll/cover.jpg
 image: /assets/images/recipes/cinnamon-roll/cover.jpg
 tags: [Colazione, Dolci, Impasti, Vegetariano]
 date: 2026-12-05
+top: true
 ---
 
 ![image](/assets/images/recipes/cinnamon-roll/cinnamon-roll.jpg)
